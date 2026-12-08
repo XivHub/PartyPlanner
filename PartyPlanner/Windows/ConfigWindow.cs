@@ -128,14 +128,14 @@ namespace PartyPlanner.Windows
             }
         }
 
-        /// <summary>The shared XIV Hub theme editor; see XivHubPluginKit/UI/THEME.md.</summary>
+        /// <summary>The shared XivHub theme editor; see XivHubPluginKit/UI/THEME.md.</summary>
         private static void DrawAppearanceSection()
         {
             ImGui.Spacing();
             ImGui.Separator();
             ImGui.Spacing();
             ImGui.Text("Appearance");
-            ImGui.TextColored(HubStyle.Faint, "Shared with every XIV Hub plugin.");
+            ImGui.TextColored(HubStyle.Faint, "Shared with every XivHub plugin.");
             ImGui.Spacing();
             HubThemeEditor.Draw(Plugin.ThemeConfig);
         }
